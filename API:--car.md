@@ -1,0 +1,14 @@
+# /car
+The /car API Gateway resource is the API endpoint for read and write requests for cars. It supports HTTP GET requests and HTTP POST requests.
+
+## GET
+HTTP GET requests are supported, and will return a list of all supported cars as JSON in the body of the response.
+
+* _queryStringParameters_ - Required field in the header of the request.
+  * _platform_ - A required parameter in the _queryStringParameters_ header. Its value must be set to one of these values: `["web", "ios"]`
+
+## POST
+HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new car formatted as JSON text.
+
+* _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
+  * Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
