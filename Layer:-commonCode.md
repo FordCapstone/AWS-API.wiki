@@ -3,7 +3,10 @@ The commonCode Lambda Layer stores shared functionality for the other Lambda fun
 It is written in Python 3.7.
 
 ## Imports
-This Layer imports the _collections_ library and the _psycopg2_ Layer.
+This Layer imports a few libraries and Layers.
+
+* _collections_ - python library.
+* _psycopg2_ - Lambda Layer.
 
 ## Static Variables
 These are the static variables contained inside commonCode.
@@ -12,7 +15,7 @@ These are the static variables contained inside commonCode.
   * `valid_code = ["web", "ios"]`
 
 ## Functions & Classes
-This Layer contains functions used by other Lambda functions.
+commonCode contains functions used by other Lambda functions.
 
 * _dbConnection_ - Makes a connection to the database specified by the parameters. Returns the connection to the database.
   * Uses the _psycopg2_ Layer
