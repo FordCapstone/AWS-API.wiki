@@ -11,7 +11,7 @@ HTTP GET requests are supported, and will return a list of all supported cars as
 The format of the returned JSON data varies based on the specified platform. (_This is not currently implemented, and the API currently returns the same JSON data for all platforms._)
 
 **web & ios**  
-The JSON data is formatted as a list of dictionaries, where each dictionary represents a car. Every dictionary for a car contains the keys: _carid_, _make_, _model_, _year_, and _ownersmanual_.
+The JSON data is formatted as a list of dictionaries, where each dictionary represents a car. Every dictionary for a car contains the keys: _carid_, _make_, _model_, _year_, and _ownermanual_.
 ```
 [
   {
