@@ -7,6 +7,23 @@ HTTP GET requests are supported, and will return a list of all supported cars as
 * _queryStringParameters_ - Required field in the header of the request.
   * _platform_ - A required parameter in the _queryStringParameters_ header. Its value must be set to one of these values: `["web", "ios"]`
 
+### JSON Format
+The format of the returned JSON data varies based on the specified platform. (_This is not currently implemented, and the API currently returns the same JSON data for all platforms._)
+
+**web & ios**
+```
+[
+  {
+    "carid": 1,
+    "make": "Ford",
+    "model": "F-150",
+    "year": 2019,
+    "ownermanual": "https://example.com"
+  },
+  ...
+]
+```
+
 ## POST
 HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new car formatted as JSON text.
 
