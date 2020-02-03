@@ -22,3 +22,13 @@ commonCode contains functions used by other Lambda functions.
   * `dbConnection(dbName, dbUser, dbHost, dbPass)`
 * _get_platform_ - Gets the target platform for the API call, where _event_ is the Lambda event object passed to the handler. Returns the platform as a string if a valid one is found, and an empty string otherwise.
   * `get_platform(event)`
+
+### HTTP Response Functions
+These functions format HTTP responses to API calls.
+
+* _response_ok_ - Creates a HTTP 200 (OK) response message.
+  * Adds _other_info_ (dict) to the response if it is specified.
+  * `response_ok(body, other_info={})`
+* _response_bad_request_ - Creates a HTTP 400 (Bad Request) response message.
+  * Adds _other_info_ (dict) to the response if it is specified.
+  * `response_bad_request(reason, other_info={})`
