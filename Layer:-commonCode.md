@@ -17,15 +17,25 @@ These are the static variables contained inside commonCode.
 ## Functions & Classes
 commonCode contains functions used by other Lambda functions.
 
-* _dbConnection_ - Makes a connection to the database specified by the parameters. Returns the connection to the database.
-  * Uses the _psycopg2_ Layer
+* _db_connect_ - Makes a connection to the database specified by the parameters. Returns the connection to the database.
+  * Uses the _psycopg2_ Layer.
   * `dbConnection(dbName, dbUser, dbHost, dbPass)`
+* _db_get_all_ - Gets all of the rows in the specified table. Returns all the rows formatted as JSON.
+  * Uses the _psycopg2_ and _toJson_ Layers.
+  * `db_get_all(conn, table)`
+* _db_get_where_ - Gets all rows from the specified table that match the given conditions. Returns all the matched rows formatted as JSON.
+  * The columns and values lists should be the same length.
+  * Passing empty lists to the columns and values parameters results in the same behavior as _db_get_all_.
+  * `db_get_where(conn, table, columns, values)`
 * _get_platform_ - Gets the target platform for the API call, where _event_ is the Lambda event object passed to the handler. Returns the platform as a string if a valid one is found, and an empty string otherwise.
   * `get_platform(event)`
 
 ### HTTP Response Functions
 These functions format HTTP responses to API calls.
 
+* _response_ - Creates a HTTP response message with the given statusCode.
+  * This is a more general version of the other HTTP response functions.
+  * `response(statusCode, body, other_info)`
 * _response_ok_ - Creates a HTTP 200 (OK) response message.
   * Adds _other_info_ (dict) to the response if it is specified.
   * `response_ok(body, other_info={})`
