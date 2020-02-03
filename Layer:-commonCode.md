@@ -1,5 +1,5 @@
 # commonCode
-The commonCode Lambda Layer stores shared functionality for the other Lambda functions.
+The commonCode Lambda Layer stores shared functionality for the other Lambda functions.  
 It is written in Python 3.7.
 
 ## Imports
