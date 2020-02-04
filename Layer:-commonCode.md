@@ -26,7 +26,25 @@ commonCode contains functions used by other Lambda functions.
 * _db_get_where_ - Gets all rows from the specified table that match the given conditions. Returns all the matched rows formatted as JSON.
   * The columns and values lists should be the same length.
   * Passing empty lists to the columns and values parameters results in the same behavior as _db_get_all_.
-  * `db_get_where(conn, table, columns, values)`
+  * A value of True in the use_or list indicates that OR should be used to join those 2 constraints instead of AND.
+  * `db_get_where(conn, table, columns, values, use_or=[])`
+  * Examples for use_or:  
+    * ```
+      columns = ["col1",    "col2",    "col3",    "col4"]
+      values  = [  1,         2,         3,         4   ]
+      
+       use_or = [      False,      True,     False      ]
+       output => "WHERE col1 = 1 AND (col2 = 2 OR col3 = 3) AND col4 = 4;"
+      
+       use_or = [      True                             ]
+       output => "WHERE (col1 = 1 OR col2 = 2) AND col3 = 3 AND col4 = 4;"
+      
+       use_or = [      True,       False,    True       ]
+       output => "WHERE (col1 = 1 OR col2 = 2) AND (col3 = 3 OR col4 = 4);"
+      
+       use_or = [                                       ]
+       output => "WHERE col1 = 1 AND col2 = 2 AND col3 = 3 AND col4 = 4;"
+      ```
 * _get_platform_ - Gets the target platform for the API call, where _event_ is the Lambda event object passed to the handler. Returns the platform as a string if a valid one is found, and an empty string otherwise.
   * `get_platform(event)`
 
