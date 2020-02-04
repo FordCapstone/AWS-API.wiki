@@ -17,7 +17,7 @@ These are the static variables contained inside readArTag_byCar.
 _There are currently no static variables._
 
 ## Functions & Classes
-readCar contains various functions for responding to API calls.
+readArTag_byCar contains various functions for responding to API calls.
 
 * _lambda_handler_ - Handler function for all Lambda events. Returns all of the AR features and Tags by car in the database as JSON text.
   * Uses the _commonCode_ Layer
