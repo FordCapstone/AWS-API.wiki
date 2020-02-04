@@ -8,7 +8,8 @@
 ***
 ## Lambda
 ### Functions
-[**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)
+[**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)  
+[**readArTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArTag_byCar)
 
 ### Layers
 [**commonCode**](https://github.com/FordCapstone/AWS-API/wiki/Layer:-commonCode)
