@@ -26,7 +26,20 @@ The JSON data is formatted as a list of dictionaries, where each dictionary repr
 ```
 
 ## POST
-HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new car formatted as JSON text.
+HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new car formatted as JSON text as shown below.
+
+### JSON Format
+The format of the JSON data for entering a new vehicle into the database. This JSON payload must be sent in the body of the POST request.
+
+[
+  {
+    "make": "Ford",
+    "model": "F-150",
+    "year": 2019,
+    "ownermanual": "https://example.com"
+  }
+]
+```
 
 * _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
   * Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
