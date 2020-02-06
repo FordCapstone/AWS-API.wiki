@@ -31,6 +31,7 @@ HTTP POST requests are supported for this resource. The body of the request must
 ### JSON Format
 The format of the JSON data for entering a new vehicle into the database. This JSON payload must be sent in the body of the POST request.
 
+```
 [
   {
     "make": "Ford",
