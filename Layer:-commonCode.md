@@ -49,6 +49,8 @@ commonCode contains functions used by other Lambda functions.
       ```
 * _get_platform_ - Gets the target platform for the API call, where _event_ is the Lambda event object passed to the handler. Returns the platform as a string if a valid one is found, and an empty string otherwise.
   * `get_platform(event)`
+* _to_json_ - Takes a list of column names and a list of tuples containing rows from the database. Returns a JSON formatted string with column name : row datum pairs.
+  * `to_json(columnNames, data)`
 
 ### HTTP Response Functions
 These functions format HTTP responses to API calls.
