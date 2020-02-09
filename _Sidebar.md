@@ -11,6 +11,7 @@
 ## Lambda
 ### Functions
 [**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)  
+[**readAr_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readAr_byCar)  
 [**readArTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArTag_byCar)  
 [**readMedia_byCarTag**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readMedia_byCarTag)
 
