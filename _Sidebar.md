@@ -5,6 +5,7 @@
 [**/car**](https://github.com/FordCapstone/AWS-API/wiki/API:-car)  
 [**/car/ar**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_ar)  
 [**/car/ar-tag**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_ar_tag)  
+[**/car/tag**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_tag)  
 [**/car-tag/media**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_tag_media)
 
 ***
