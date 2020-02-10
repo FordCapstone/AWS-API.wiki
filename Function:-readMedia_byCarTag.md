@@ -12,7 +12,7 @@ This Function imports a few libraries and Layers.
 * _toJson_ - Lambda Layer.
 
 ## Static Variables
-These are the static variables contained inside readArTag_byCar.
+These are the static variables contained inside readMedia_byCarTag.
 
 _There are currently no static variables._
 
