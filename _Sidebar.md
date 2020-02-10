@@ -14,8 +14,8 @@
 [**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)  
 [**readAr_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readAr_byCar)  
 [**readArTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArTag_byCar)  
-[**readMedia_byCarTag**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readMedia_byCarTag)  
 [**readTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readTag_byCar)  
+[**readMedia_byCarTag**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readMedia_byCarTag)
 
 ### Layers
 [**commonCode**](https://github.com/FordCapstone/AWS-API/wiki/Layer:-commonCode)
