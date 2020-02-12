@@ -38,7 +38,7 @@ The format of the JSON data for adding new media to a vehicle. This JSON payload
 {
   "carId": "1",
   "name": "Sync Instructional Video",
-  "type": "Viedo",
+  "type": "Video",
   "link": "https://example.com"
   "primaryTag": 22
   "secondaryTag": null
