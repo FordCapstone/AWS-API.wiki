@@ -1,8 +1,8 @@
 # /car
-The /car API Gateway resource is the API endpoint for read and write requests for cars. It supports HTTP GET requests and HTTP POST requests.
+The /car API Gateway resource is the API endpoint for read and write requests for cars. It supports HTTP GET, POST, and DELETE requests.
 
 ## GET
-HTTP GET requests are supported, and will return a list of all supported cars as JSON in the body of the response.
+HTTP GET requests are supported, and returns a list of all supported cars as JSON in the body of the response.
 
 * _queryStringParameters_ - Required field in the header of the request.
   * _platform_ - A required parameter in the _queryStringParameters_ header. Its value must be set to one of these values: `["web", "ios"]`
@@ -28,6 +28,9 @@ The JSON data is formatted as a list of dictionaries, where each dictionary repr
 ## POST
 HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new car formatted as JSON text as shown below.
 
+* _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
+  * Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
+
 ### JSON Format
 The format of the JSON data for entering a new vehicle into the database. This JSON payload must be sent in the body of the POST request.
 
@@ -40,5 +43,9 @@ The format of the JSON data for entering a new vehicle into the database. This J
 }
 ```
 
-* _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
-  * Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
+## DELETE
+HTTP DELETE requests are supported for this resource, and are used to delete a specific car. The body of the response contains a string describing the result of the request.
+
+* _queryStringParameters_ - Required field in the header of the request.
+  * _carid_ - A required parameter in the _queryStringParameters_ header. Its value must be set to an integer.
+
