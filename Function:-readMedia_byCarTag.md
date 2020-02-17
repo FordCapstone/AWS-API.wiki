@@ -8,8 +8,7 @@ This Function imports a few libraries and Layers.
 * _commonCode_ - Lambda Layer.
 * _json_ - python library.
 * _os_ - python library.
-* _psycopg2_ - Lambda Layer.
-* _toJson_ - Lambda Layer.
+* _psycopg2_ - external library imported through a Lambda Layer.
 
 ## Static Variables
 These are the static variables contained inside readMedia_byCarTag.
