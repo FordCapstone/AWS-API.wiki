@@ -1,5 +1,5 @@
 # readTag_byCar
-The readTag_byCar Lambda Function handles read requests for tags by car. It is called to handle HTTP GET requests sent to API Gateway _/car/tag_.  
+The readTag_byCar Lambda Function handles read requests for Tags by car. It is called to handle HTTP GET requests sent to API Gateway _/car/tag_.  
 It is written in Python 3.7.
 
 ## Imports
@@ -8,7 +8,7 @@ This Function imports a few libraries and Layers.
 * _commonCode_ - Lambda Layer.
 * _json_ - python library.
 * _os_ - python library.
-* _psycopg2_ - Lambda Layer.
+* _psycopg2_ - external library imported through a Lambda Layer.
 
 ## Static Variables
 These are the static variables contained inside readTag_byCar.
