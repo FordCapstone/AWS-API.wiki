@@ -38,8 +38,7 @@ The format of the JSON data for entering a new vehicle into the database. This J
 {
   "make": "Ford",
   "model": "F-150",
-  "year": 2019,
-  "ownermanual": "https://example.com"
+  "year": 2019
 }
 ```
 
