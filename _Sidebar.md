@@ -8,7 +8,7 @@
 [**/car/media**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_media)  
 [**/car/tag**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_tag)  
 [**/car-tag/media**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_tag_media)  
-[**/media**](https://github.com/FordCapstone/AWS-API/wiki/API:-media)
+[**/media**](https://github.com/FordCapstone/AWS-API/wiki/API:-media) 
 [**/ar-button**](https://github.com/FordCapstone/AWS-API/wiki/API:-button)
 
 ***
