@@ -7,6 +7,7 @@ HTTP GET requests are supported, and returns a list of all available AR buttons 
 JSON Format
 The format of the returned JSON data is shown below.
 
+```
 [
   {
     "ar_buttonId": 1,
@@ -16,3 +17,4 @@ The format of the returned JSON data is shown below.
   },
   ...
 ]
+```
