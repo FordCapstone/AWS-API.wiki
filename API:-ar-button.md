@@ -1,10 +1,10 @@
-/ar-button
+# /ar-button
 The /ar-button API Gateway resource is the API endpoint for read requests for all available AR buttons on the web application. It supports HTTP GET requests.
 
-GET
+## GET
 HTTP GET requests are supported, and returns a list of all available AR buttons as JSON in the body of the response.
 
-JSON Format
+## JSON Format
 The format of the returned JSON data is shown below.
 
 ```
