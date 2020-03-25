@@ -16,7 +16,6 @@ The JSON data is formatted as a list containing a dictionary for each AR feature
 [
   {
     "arid": 1,
-    "carid": 1,
     "feature": "Audio Control",
     "section": "Steering Wheel",
     "location": "Left Middle",
