@@ -8,10 +8,8 @@ HTTP GET requests are supported, and will return a list of all AR features for t
   * _carid_ - A required parameter in the _queryStringParameters_ header. Its value must be set to an integer.
 
 ### JSON Format
-The format of the returned JSON data varies based on the specified platform. (_This is not currently implemented, and the API currently returns the same JSON data for all platforms._)
+The format of the returned JSON data is shown below.
 
-**web & ios**  
-The JSON data is formatted as a list containing a dictionary for each AR feature. And each dictionary contains the keys: _arid_, _carid_, and _feature_.  
 ```
 [
   {
