@@ -32,7 +32,7 @@ HTTP POST requests are supported for this resource. The body of the request must
 JSON Format
 The format of the JSON data for adding a new AR feature to a vehicle. This JSON payload must be sent in the body of the POST request.
 
-'''
+```
 {
   "carId": 1,
   "enabled": true|false,
@@ -41,7 +41,7 @@ The format of the JSON data for adding a new AR feature to a vehicle. This JSON 
   "secondaryTag": null,
   "arButtonId": 1
 }
-'''
+```
 
 ### Authorization - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
 Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
