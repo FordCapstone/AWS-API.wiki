@@ -43,5 +43,5 @@ The format of the JSON data for adding a new AR feature to a vehicle. This JSON 
 }
 ```
 
-### Authorization - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
-Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
+* _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
+  * Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
