@@ -13,7 +13,7 @@ The format of the returned JSON data is shown below.
 ```
 [
   {
-    "arid": 1,
+    "ar_buttonId": 1,
     "enabled" : true
     "feature": "Audio Control",
     "section": "Steering Wheel",
