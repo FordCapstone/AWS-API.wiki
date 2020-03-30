@@ -33,14 +33,17 @@ JSON Format
 The format of the JSON data for adding a new AR feature to a vehicle. This JSON payload must be sent in the body of the POST request.
 
 ```
-{
+[
+  {
   "carId": 1,
   "enabled": true|false,
   "location": "Right Middle",
   "primaryTag": 22,
   "secondaryTag": null,
   "arButtonId": 1
-}
+  },
+  ...
+]
 ```
 
 * _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
