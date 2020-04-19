@@ -29,7 +29,7 @@ The format of the returned JSON data is shown below.
 ## POST
 HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new AR feature formatted as JSON text as shown below.
 
-JSON Format
+### JSON Format
 The format of the JSON data for adding a new AR feature to a vehicle. This JSON payload must be sent in the body of the POST request.
 
 ```
