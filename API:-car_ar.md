@@ -1,5 +1,5 @@
 # /car/ar
-The /car/ar API Gateway resource is the API endpoint for read requests for AR features for a specific car (specified by the carId). It supports HTTP GET requests.
+The /car/ar API Gateway resource is the API endpoint for read requests for AR features for a specific car (specified by the carId). It supports HTTP GET and POST requests.
 
 ## GET
 HTTP GET requests are supported, and will return a list of all AR features for the car as JSON in the body of the response.
