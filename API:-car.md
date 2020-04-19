@@ -20,6 +20,7 @@ The JSON data is formatted as a list of dictionaries, where each dictionary repr
     "model": "F-150",
     "year": 2019,
     "ownermanual": "https://example.com"
+    "icon": "https://example.com/icon.png"
   },
   ...
 ]
