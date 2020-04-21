@@ -46,8 +46,8 @@ commonCode contains functions used by other Lambda functions.
        use_or = [                                       ]
        output => "WHERE col1 = 1 AND col2 = 2 AND col3 = 3 AND col4 = 4;"
       ```
-* _get_platform_ - Gets the target platform for the API call, where _event_ is the Lambda event object passed to the handler. Returns the platform as a string if a valid one is found, and an empty string otherwise.
-  * `get_platform(event)`
+* _get_queryString_ - Gets the specified parameter from the queryStringParameters header, where event is the Lambda event object passed to the handler. Returns the value as a string if a one is found, and an empty string otherwise.
+  * `get_queryString(event, parameter)`
 * _to_json_ - Takes a list of column names and a list of tuples containing rows from the database. Returns a JSON formatted string with column name : row datum pairs.
   * `to_json(columnNames, data)`
 
