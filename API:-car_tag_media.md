@@ -9,9 +9,6 @@ HTTP GET requests are supported, and will return a list of all media for the car
   * _tagid_ - A required parameter in the _queryStringParameters_ header. Its value must be set to an integer.
 
 ### JSON Format
-The format of the returned JSON data varies based on the specified platform. (_This is not currently implemented, and the API currently returns the same JSON data for all platforms._)
-
-**web & ios**  
 The JSON data is formatted as a list containing the media data. Each entry in the list is a dictionary describing a media entry from the database.
 ```
 [
