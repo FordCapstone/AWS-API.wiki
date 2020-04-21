@@ -18,6 +18,7 @@
 [**deleteCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-deleteCar)  
 [**deleteMedia**](https://github.com/FordCapstone/AWS-API/wiki/Function:-deleteMedia)  
 [**generateTags**](https://github.com/FordCapstone/AWS-API/wiki/Function:-generateTags)  
+[**readArButtons**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArButtons)  
 [**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)  
 [**readAr_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readAr_byCar)  
 [**readArTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArTag_byCar)  
