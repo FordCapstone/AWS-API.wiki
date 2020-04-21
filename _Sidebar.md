@@ -15,6 +15,7 @@
 ## Lambda
 ### Functions
 [**createCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-createCar)  
+[**deleteCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-deleteCar)  
 [**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)  
 [**readAr_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readAr_byCar)  
 [**readArTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArTag_byCar)  
