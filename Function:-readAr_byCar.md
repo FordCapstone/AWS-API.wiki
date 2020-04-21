@@ -11,17 +11,13 @@ This Function imports a few libraries and Layers.
 * _psycopg2_ - external library imported through a Lambda Layer.
 
 ## Static Variables
-These are the static variables contained inside readAr_byCar.
-
-_There are currently no static variables._
+There are no static variables contained inside readAr_byCar.
 
 ## Functions & Classes
 readAr_byCar contains various functions for responding to API calls.
 
-* _lambda_handler_ - Handler function for all Lambda events. Returns all of the AR features and Tags by car in the database as JSON text.
-  * Uses the _commonCode_ Layer
+* _lambda_handler_ - Handler function for all Lambda events. Returns all of the AR buttons and AR features in the database by car as JSON text.
   * `lambda_handler(event, context)`
 * _get_ar_by_car_ - Retrieves all AR features for a specific car from the database. Returns the AR features as JSON.
-  * Takes a database connection as a parameter - _conn_
-  * Selects AR features based on a specified parameter - _carId_
   * `get_ar_by_car(conn, carId)`
+
