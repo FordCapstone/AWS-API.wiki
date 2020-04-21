@@ -22,7 +22,7 @@ commonCode contains functions used by other Lambda functions.
   * Uses the _psycopg2_ Layer.
   * `dbConnection(dbName, dbUser, dbHost, dbPass)`
 * _db_get_all_ - Gets all of the rows in the specified table. Returns all the rows formatted as JSON.
-  * Uses the _psycopg2_ and _toJson_ Layers.
+  * Uses the _psycopg2_ Layer.
   * `db_get_all(conn, table)`
 * _db_get_where_ - Gets all rows from the specified table that match the given conditions. Returns all the matched rows formatted as JSON.
   * The columns and values lists should be the same length.
