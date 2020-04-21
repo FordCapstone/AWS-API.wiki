@@ -5,12 +5,10 @@ It is written in Python 3.7.
 ## Imports
 This Function imports a few libraries and Layers.
 
-* _boto3_ - python library.
 * _commonCode_ - Lambda Layer.
 * _json_ - python library.
 * _os_ - python library.
-* _re_ - python library.
-* _requests_ - Lambda Layer.
+* _psycopg2_ - Lambda Layer.
 
 ## Static Variables
 There are no static variables contained inside deleteCar.
