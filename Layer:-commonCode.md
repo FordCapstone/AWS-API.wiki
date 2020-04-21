@@ -12,8 +12,8 @@ This Layer imports a few libraries and Layers.
 ## Static Variables
 These are the static variables contained inside commonCode.
 
-* _valid_code_ - A list containing the supported platforms for the API.
-  * `valid_code = ["web", "ios"]`
+* _valid_platforms_ - A list containing the supported platforms for the API.
+  * `valid_platforms = ["web", "ios"]`
 
 ## Functions & Classes
 commonCode contains functions used by other Lambda functions.
