@@ -7,7 +7,6 @@ This Layer imports a few libraries and Layers.
 
 * _collections_ - python library.
 * _psycopg2_ - Lambda Layer.
-* _toJson_ - Lambda Layer.
 * _json_ - python library.
 
 ## Static Variables
