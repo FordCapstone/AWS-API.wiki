@@ -9,9 +9,6 @@ HTTP GET requests are supported, and will return a list of all media for the car
   * _tagnames_ - An optional parameter in the _queryStringParameters_ header. It causes the names of the tags to be returned with the JSON data if its value is set to `"true"`.
 
 ### JSON Format
-The format of the returned JSON data varies based on the specified platform. (_This is not currently implemented, and the API currently returns the same JSON data for all platforms._)
-
-**web & ios**  
 The JSON data is formatted as a list containing the media data. Each entry in the list is a dictionary describing a media entry from the database.
 ```
 [
