@@ -16,7 +16,7 @@ These are the static variables contained inside readCar.
 _There are currently no static variables._
 
 ## Functions & Classes
-readCar contains various functions for responding to API calls.
+readCar contains various functions for handling requests.
 
 * _lambda_handler_ - Handler function for all Lambda events. Returns all of the cars in the database as JSON text.
   * Uses the _commonCode_ Layer
