@@ -8,9 +8,6 @@ HTTP GET requests are supported, and will return a list of all tags for the car 
   * _carid_ - A required parameter in the _queryStringParameters_ header. Its value must be set to an integer.
 
 ### JSON Format
-The format of the returned JSON data varies based on the specified platform. (_This is not currently implemented, and the API currently returns the same JSON data for all platforms._)
-
-**web & ios**  
 The JSON data is formatted as a list containing a dictionary for each tag. The dictionary keys are: _tagid_, _carid_, _name_, _primarytag_, _page_, and _primarytagid_.
 ```
 [
