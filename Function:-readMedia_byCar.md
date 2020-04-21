@@ -1,5 +1,5 @@
 # readMedia_byCar
-The readMedia_byCar Lambda Function handles read requests for Media for a specific car. It is called to handle HTTP GET requests sent to API Gateway _/car/media_.  
+The readMedia_byCar Lambda Function handles read requests for media for a specific car. It is called to handle HTTP GET requests sent to API Gateway _/car/media_.  
 It is written in Python 3.7.
 
 ## Imports
