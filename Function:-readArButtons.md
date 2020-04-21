@@ -19,5 +19,5 @@ readArButtons contains various functions for handling requests.
 * _lambda_handler_ - Handler function for all Lambda events. Returns all available AR buttons as JSON text.
   * `lambda_handler(event, context)`
 * _getArButtons_ - Retrieves all available AR buttons from the database. Returns the buttons as JSON.
-  * `get_car_all(conn)`
+  * `getArButtons(conn)`
 
