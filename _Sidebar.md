@@ -21,7 +21,6 @@
 [**readArButtons**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArButtons)  
 [**readAr_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readAr_byCar)  
 [**readCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readCar)  
-[**readArTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readArTag_byCar)  
 [**readMedia_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readMedia_byCar)  
 [**readTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readTag_byCar)  
 [**readMedia_byCarTag**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readMedia_byCarTag)
