@@ -2,7 +2,7 @@
 
 ***
 ## API Gateway
-[**/ar-button**](https://github.com/FordCapstone/AWS-API/wiki/API:-ar-button)  
+[**/ar-button**](https://github.com/FordCapstone/AWS-API/wiki/API:-ar_button)  
 [**/car**](https://github.com/FordCapstone/AWS-API/wiki/API:-car)  
 [**/car/ar**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_ar)  
 [**/car/ar-tag**](https://github.com/FordCapstone/AWS-API/wiki/API:-car_ar_tag)  
