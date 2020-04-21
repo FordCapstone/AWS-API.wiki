@@ -56,6 +56,7 @@ These functions format HTTP responses to API calls.
 
 * _response_ - Creates a HTTP response message with the given statusCode.
   * This is a more general version of the other HTTP response functions.
+  * _other_info_ is a dictionary of values to be added to the HTTP response message.
   * `response(statusCode, body, other_info)`
 * _response_ok_ - Creates a HTTP 200 (OK) response message.
   * Adds _other_info_ (dict) to the response if it is specified.
