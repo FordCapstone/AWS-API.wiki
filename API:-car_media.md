@@ -48,7 +48,7 @@ If _tagnames_ is set to `true` in the _queryStringParameters_ header, each dicti
 
 
 ## POST
-HTTP POST requests are supported for this resource. The body of the request must contain all of the information for a new media entry formatted as JSON text as shown below.
+HTTP POST requests are supported for this resource. The body of the request must contain all the information for a new media entry formatted as JSON text as shown below.
 
 * _Authorization_ - Required header field for all POST requests. POST requests are authenticated with Cognito user pools using the token set in this header.
   * Must be set to a valid Cognito token from the correct user pool. The token is usually obtained by logging in to the web app.
