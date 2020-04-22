@@ -27,6 +27,7 @@
 [**writeAr**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeAr)  
 [**writeArButtons**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeArButtons)  
 [**writeCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeCar)  
+[**writeMedia**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeMedia)  
 
 ### Layers
 [**commonCode**](https://github.com/FordCapstone/AWS-API/wiki/Layer:-commonCode)
