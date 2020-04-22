@@ -26,6 +26,7 @@
 [**readTag_byCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-readTag_byCar)  
 [**writeAr**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeAr)  
 [**writeArButtons**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeArButtons)  
+[**writeCar**](https://github.com/FordCapstone/AWS-API/wiki/Function:-writeCar)  
 
 ### Layers
 [**commonCode**](https://github.com/FordCapstone/AWS-API/wiki/Layer:-commonCode)
