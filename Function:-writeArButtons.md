@@ -1,5 +1,5 @@
 # writeArButtons
-The writeArButtons Lambda Function handles write requests for AR buttons. It is has no available endpoint in API Gateway, but it is needed to setup or update the AR buttons in the database.  
+The writeArButtons Lambda Function handles write requests for AR buttons. It has no available endpoint in API Gateway, but it is needed to setup or update the AR buttons in the database.  
 It is written in Python 3.7.
 
 ## Imports
