@@ -1,5 +1,5 @@
 # writeCar
-The writeCar Lambda Function handles write requests for cars. It is has no available endpoint in API Gateway, but it is needed to create cars in the database.  
+The writeCar Lambda Function handles write requests for cars. It has no available endpoint in API Gateway, but it is needed to create cars in the database.  
 It is written in Python 3.7.
 
 ## Imports
