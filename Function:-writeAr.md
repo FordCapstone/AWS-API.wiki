@@ -19,5 +19,5 @@ writeAr contains various functions for handling requests.
 * _lambda_handler_ - Handler function for all Lambda events. Parses the information passed from API Gateway and attempts to add or update AR data in the database.
   * `lambda_handler(event, context)`
 * _insertAr_ - Inserts AR data into the ar table in the database.
-  * `get_tag_by_car(conn, ar)`
+  * `insertAr(conn, ar)`
 
